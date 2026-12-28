@@ -22,7 +22,7 @@ def get_admin_pin() -> str:
     try:
         return str(st.secrets["ADMIN_PIN"])
     except Exception:
-        return "1234"
+        return "1210"
 
 
 ADMIN_PIN = get_admin_pin()
@@ -96,12 +96,7 @@ with st.sidebar:
         ["🔍 Verifică lucrarea mea", "⭐ Recenzii clienți", "🔐 Panou Admin"],
         index=0,
     )
-    st.divider()
-    st.caption("💡 Coduri demo (dacă nu au fost șterse):")
-    st.code("LIC-2026-01", language=None)
-    st.code("DIS-2026-02", language=None)
-    st.code("ESE-2026-03", language=None)
-    st.caption("PIN Admin implicit: `1234`")
+   
 
 if page == "🔍 Verifică lucrarea mea":
     st.markdown("""
